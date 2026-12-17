@@ -1,0 +1,9 @@
+# Здесь настроена автоматическая проверка оформления и частых ошибок в Python-коде
+
+[tool.ruff]
+line-length = 79
+target-version = "py310"
+exclude = [".venv", "build", "work", "_archive"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

@@ -1,0 +1,140 @@
+{
+  "excluded": [
+    "warehouse/design.py",
+    "tests/",
+    "tools/",
+    "work/",
+    "comments",
+    "blank lines",
+    "docstrings"
+  ],
+  "physical_lines": 4893,
+  "code_lines": 3849,
+  "files": [
+    {
+      "file": "app.py",
+      "physical_lines": 6,
+      "code_lines": 3
+    },
+    {
+      "file": "warehouse\\__init__.py",
+      "physical_lines": 4,
+      "code_lines": 1
+    },
+    {
+      "file": "warehouse\\application.py",
+      "physical_lines": 128,
+      "code_lines": 96
+    },
+    {
+      "file": "warehouse\\catalog_page.py",
+      "physical_lines": 331,
+      "code_lines": 261
+    },
+    {
+      "file": "warehouse\\config.py",
+      "physical_lines": 45,
+      "code_lines": 29
+    },
+    {
+      "file": "warehouse\\dashboard_page.py",
+      "physical_lines": 119,
+      "code_lines": 106
+    },
+    {
+      "file": "warehouse\\demo.py",
+      "physical_lines": 255,
+      "code_lines": 236
+    },
+    {
+      "file": "warehouse\\dialogs.py",
+      "physical_lines": 559,
+      "code_lines": 470
+    },
+    {
+      "file": "warehouse\\domain.py",
+      "physical_lines": 171,
+      "code_lines": 106
+    },
+    {
+      "file": "warehouse\\files.py",
+      "physical_lines": 251,
+      "code_lines": 186
+    },
+    {
+      "file": "warehouse\\gallery.py",
+      "physical_lines": 201,
+      "code_lines": 173
+    },
+    {
+      "file": "warehouse\\labels.py",
+      "physical_lines": 45,
+      "code_lines": 34
+    },
+    {
+      "file": "warehouse\\main_window.py",
+      "physical_lines": 356,
+      "code_lines": 290
+    },
+    {
+      "file": "warehouse\\movement_page.py",
+      "physical_lines": 254,
+      "code_lines": 204
+    },
+    {
+      "file": "warehouse\\notes_page.py",
+      "physical_lines": 138,
+      "code_lines": 104
+    },
+    {
+      "file": "warehouse\\operations.py",
+      "physical_lines": 270,
+      "code_lines": 210
+    },
+    {
+      "file": "warehouse\\planner_page.py",
+      "physical_lines": 252,
+      "code_lines": 218
+    },
+    {
+      "file": "warehouse\\reference_page.py",
+      "physical_lines": 140,
+      "code_lines": 106
+    },
+    {
+      "file": "warehouse\\report_page.py",
+      "physical_lines": 158,
+      "code_lines": 122
+    },
+    {
+      "file": "warehouse\\reports.py",
+      "physical_lines": 175,
+      "code_lines": 145
+    },
+    {
+      "file": "warehouse\\storage.py",
+      "physical_lines": 383,
+      "code_lines": 280
+    },
+    {
+      "file": "warehouse\\tasks.py",
+      "physical_lines": 71,
+      "code_lines": 44
+    },
+    {
+      "file": "warehouse\\ui_common.py",
+      "physical_lines": 76,
+      "code_lines": 49
+    },
+    {
+      "file": "warehouse\\widgets.py",
+      "physical_lines": 276,
+      "code_lines": 190
+    },
+    {
+      "file": "warehouse\\wizard.py",
+      "physical_lines": 229,
+      "code_lines": 186
+    }
+  ]
+}
